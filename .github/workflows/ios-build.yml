@@ -1,0 +1,32 @@
+name: Build iPhone prototype
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unsigned-build:
+    runs-on: xcode-27
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for an iPhone
+        run: |
+          xcodebuild -project SweetSwipe.xcodeproj -scheme SweetSwipe \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/sweet-swipe" \
+            CODE_SIGNING_ALLOWED=NO build
+      - name: Package the unsigned app
+        run: |
+          mkdir -p "$RUNNER_TEMP/sweet-swipe-package/Payload"
+          ditto "$RUNNER_TEMP/sweet-swipe/Build/Products/Release-iphoneos/SweetSwipe.app" \
+            "$RUNNER_TEMP/sweet-swipe-package/Payload/SweetSwipe.app"
+          cd "$RUNNER_TEMP/sweet-swipe-package"
+          ditto -c -k --keepParent Payload SweetSwipe-Live-unsigned.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SweetSwipe-Live-unsigned
+          path: ${{ runner.temp }}/sweet-swipe-package/SweetSwipe-Live-unsigned.ipa
+          if-no-files-found: error
