@@ -1,0 +1,106 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+    AA0000000000000000000001 = {
+      isa = PBXProject; attributes = { LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; }; buildConfigurationList = AA0000000000000000000008; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, Base,); mainGroup = AA0000000000000000000004; productRefGroup = AA000000000000000000000C; projectDirPath = ""; projectRoot = ""; targets = (AA0000000000000000000002,);
+    };
+    AA0000000000000000000002 = {
+      isa = PBXNativeTarget; buildConfigurationList = AA0000000000000000000009; buildPhases = (AA0000000000000000000005, AA0000000000000000000007, AA0000000000000000000006,); buildRules = (); dependencies = (); name = SweetSwipe; productName = SweetSwipe; productReference = AA000000000000000000000A; productType = "com.apple.product-type.application";
+    };
+    AA0000000000000000000004 = {
+      isa = PBXGroup; children = (AA000000000000000000000B, AA000000000000000000000C,); sourceTree = "<group>";
+    };
+    AA0000000000000000000005 = {
+      isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AA000000000000000000001E, AA000000000000000000001F, AA0000000000000000000020, AA0000000000000000000021,); runOnlyForDeploymentPostprocessing = 0;
+    };
+    AA0000000000000000000006 = {
+      isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (AA0000000000000000000022, AA0000000000000000000023,); runOnlyForDeploymentPostprocessing = 0;
+    };
+    AA0000000000000000000007 = {
+      isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;
+    };
+    AA0000000000000000000008 = {
+      isa = XCConfigurationList; buildConfigurations = (AA000000000000000000000D, AA000000000000000000000E,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;
+    };
+    AA0000000000000000000009 = {
+      isa = XCConfigurationList; buildConfigurations = (AA000000000000000000000F, AA0000000000000000000010,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;
+    };
+    AA000000000000000000000A = {
+      isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SweetSwipe.app; sourceTree = BUILT_PRODUCTS_DIR;
+    };
+    AA000000000000000000000B = {
+      isa = PBXGroup; children = (AA0000000000000000000014, AA0000000000000000000015, AA0000000000000000000016, AA0000000000000000000017, AA0000000000000000000018, AA0000000000000000000019, AA000000000000000000001A, AA000000000000000000001B,); path = SweetSwipe; sourceTree = "<group>";
+    };
+    AA000000000000000000000C = {
+      isa = PBXGroup; children = (AA000000000000000000000A,); name = Products; sourceTree = "<group>";
+    };
+    AA000000000000000000000D = {
+      isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 27.0; SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug;
+    };
+    AA000000000000000000000E = {
+      isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 27.0; SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release;
+    };
+    AA000000000000000000000F = {
+      isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_ENTITLEMENTS = SweetSwipe/SweetSwipe.entitlements; CODE_SIGN_STYLE = Automatic;
+      CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = SweetSwipe/Info.plist;
+      LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+      MARKETING_VERSION = 0.1; PRODUCT_BUNDLE_IDENTIFIER = net.sweetswipe.live;
+      PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+      SUPPORTS_MACCATALYST = NO; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;  }; name = Debug;
+    };
+    AA0000000000000000000010 = {
+      isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_ENTITLEMENTS = SweetSwipe/SweetSwipe.entitlements; CODE_SIGN_STYLE = Automatic;
+      CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = SweetSwipe/Info.plist;
+      LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+      MARKETING_VERSION = 0.1; PRODUCT_BUNDLE_IDENTIFIER = net.sweetswipe.live;
+      PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+      SUPPORTS_MACCATALYST = NO; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;  }; name = Release;
+    };
+    AA0000000000000000000014 = {
+      isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweetSwipeApp.swift; sourceTree = "<group>";
+    };
+    AA0000000000000000000015 = {
+      isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LivePreview.swift; sourceTree = "<group>";
+    };
+    AA0000000000000000000016 = {
+      isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScan.swift; sourceTree = "<group>";
+    };
+    AA0000000000000000000017 = {
+      isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardCard.swift; sourceTree = "<group>";
+    };
+    AA0000000000000000000018 = {
+      isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = engine.js; sourceTree = "<group>";
+    };
+    AA0000000000000000000019 = {
+      isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = live.js; sourceTree = "<group>";
+    };
+    AA000000000000000000001A = {
+      isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";
+    };
+    AA000000000000000000001B = {
+      isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SweetSwipe.entitlements; sourceTree = "<group>";
+    };
+    AA000000000000000000001E = {
+      isa = PBXBuildFile; fileRef = AA0000000000000000000014;
+    };
+    AA000000000000000000001F = {
+      isa = PBXBuildFile; fileRef = AA0000000000000000000015;
+    };
+    AA0000000000000000000020 = {
+      isa = PBXBuildFile; fileRef = AA0000000000000000000016;
+    };
+    AA0000000000000000000021 = {
+      isa = PBXBuildFile; fileRef = AA0000000000000000000017;
+    };
+    AA0000000000000000000022 = {
+      isa = PBXBuildFile; fileRef = AA0000000000000000000018;
+    };
+    AA0000000000000000000023 = {
+      isa = PBXBuildFile; fileRef = AA0000000000000000000019;
+    };
+  };
+  rootObject = AA0000000000000000000001;
+}
